@@ -1,0 +1,19 @@
+@IHttpResilienceService_HostAddress = http://localhost:5278
+
+POST {{IHttpResilienceService_HostAddress}}/api/pollky/batch
+Content-Type: application/json
+
+[
+  {
+    "id": "users",
+    "url": "https://jsonplaceholder.typicode.com/users/1"
+  },
+  {
+    "id": "create-post",
+    "url": "https://jsonplaceholder.typicode.com/posts",
+    "method": "POST",
+    "body": { "title": "hello", "body": "world", "userId": 1 }
+  }
+]
+
+###
